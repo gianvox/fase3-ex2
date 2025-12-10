@@ -1,0 +1,54 @@
+primeiro passo foi entrar no diretório correto
+
+    cd Fase5/Ex2
+
+depois usei o comando para criar o repositório git
+
+    git init
+
+usei para adicionar os arquivos e pastas ao staging
+
+    git add .
+
+fiz o comit inicial
+
+    git commit -m "commit inicial com a estrutura do projeto"
+
+depois de alterar as classes do model adicionei elas ao staging
+
+    git add .
+
+então fiz o commit das classes modelo
+
+    git commit -m "commit com classes modelo"
+
+alterando de pois as classes controller adicionei elas ao staging 
+
+    git add .
+
+então fiz o commit final
+
+    git comit -m "commit com os metodos atualizados"
+
+após isso crio um brach para conseguir subir o comit
+
+    git branch -M main
+
+    git status (para verificar se os arquivos foram adicionados corretamente)
+
+depois crio o git remote com o link do repoisório no git hub
+
+    git remote remove origin 2>$null
+
+    git remote add origin https://github.com/luccagian/fase3-ex2.git
+
+    git remote -v
+
+ao final faço o push para alterar no repositório
+
+    git push -u origin main
+
+
+
+
+Ensina como funciona o Git e como usa-lo com o projeto
